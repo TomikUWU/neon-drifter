@@ -41,7 +41,7 @@ FPS = 60
 TITLE = "Neon Drifter"
 APP_VERSION = "1.0.0"
 SAVE_FILE = runtime_path("save_data.json")
-UPDATE_MANIFEST_URL = "https://example.com/neondrifter/update_manifest.json"
+UPDATE_MANIFEST_URL = "https://raw.githubusercontent.com/TomikUWU/neon-drifter/main/update_manifest.json"
 
 CYAN = (72, 248, 255)
 MAGENTA = (255, 62, 182)
