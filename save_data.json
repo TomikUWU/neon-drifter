@@ -1,0 +1,14 @@
+{
+  "meta_scrap": 0,
+  "high_score": 0,
+  "upgrades": {
+    "damage": 0,
+    "firerate": 0,
+    "speed": 0,
+    "max_hp": 0
+  },
+  "owned_weapons": [
+    "blaster"
+  ],
+  "selected_weapon": "blaster"
+}
